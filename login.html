@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Expense Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* Specific styles for auth pages to center the box */
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px;
+      }
+      .auth-card {
+        width: 100%;
+        max-width: 400px;
+        text-align: center;
+      }
+      .auth-link {
+        margin-top: 15px;
+        display: block;
+        color: var(--accent);
+        text-decoration: none;
+      }
+      .auth-link:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card auth-card">
+      <h2>Welcome Back</h2>
+      <p>Login to manage your expenses</p>
+
+      <label style="text-align: left">Username</label>
+      <input type="text" id="loginUsername" placeholder="Enter username" />
+
+      <label style="text-align: left">Password</label>
+      <input type="password" id="loginPassword" placeholder="Enter password" />
+
+      <button onclick="login()">Login</button>
+
+      <a href="signup.html" class="auth-link">Don't have an account? Sign up</a>
+    </div>
+
+    <script src="auth.js"></script>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up - Expense Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px;
+      }
+      .auth-card {
+        width: 100%;
+        max-width: 400px;
+        text-align: center;
+      }
+      .auth-link {
+        margin-top: 15px;
+        display: block;
+        color: var(--accent);
+        text-decoration: none;
+      }
+      .auth-link:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card auth-card">
+      <h2>Create Account</h2>
+      <p>Start tracking your expenses today</p>
+
+      <label style="text-align: left">Username</label>
+      <input type="text" id="signupUsername" placeholder="Choose a username" />
+
+      <label style="text-align: left">Password</label>
+      <input
+        type="password"
+        id="signupPassword"
+        placeholder="Create a password"
+      />
+
+      <button onclick="signup()">Sign Up</button>
+
+      <a href="login.html" class="auth-link">Already have an account? Login</a>
+    </div>
+
+    <script src="auth.js"></script>
+  </body>
+</html>
